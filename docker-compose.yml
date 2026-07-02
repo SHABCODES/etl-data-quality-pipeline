@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  pipeline:
+    build: .
+    volumes:
+      - ./data:/app/data
+    environment:
+      # Switch to the postgres service below by uncommenting DATABASE_URL
+      # and adding psycopg2-binary to requirements.txt.
+      - DATABASE_URL=sqlite:///data/processed/orders.db
+    depends_on: []
+
+  # Optional Postgres target for the "production-like" upgrade path.
+  # postgres:
+  #   image: postgres:16
+  #   environment:
+  #     POSTGRES_DB: orders
+  #     POSTGRES_USER: orders_user
+  #     POSTGRES_PASSWORD: orders_pass
+  #   ports:
+  #     - "5432:5432"
+  #   volumes:
+  #     - pg_data:/var/lib/postgresql/data
+
+# volumes:
+#   pg_data:
