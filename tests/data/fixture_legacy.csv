@@ -1,0 +1,5 @@
+order_id,customer_email,order_date,amount,currency,status,country,product_sku,quantity
+LEG-1,alice@example.com,2026-01-15,49.99,USD,completed,US,SKU-1001,2
+LEG-2,,2026-01-16,19.99,EUR,pending,GB,SKU-1002,1
+LEG-3,bob@example.com,not-a-date,29.99,GBP,completed,GB,SKU-1003,3
+LEG-4,carol@example.com,2026-01-17,10.00,ZZZ,completed,US,SKU-1004,1

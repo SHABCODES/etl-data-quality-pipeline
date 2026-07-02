@@ -1,0 +1,24 @@
+[
+  {
+    "order_id": "API-1",
+    "customer_email": "dave@example.com",
+    "order_date": "01/18/2026",
+    "amount": "$59.99",
+    "currency": "usd",
+    "status": "compelted",
+    "country": "United States",
+    "product_sku": "SKU-2001",
+    "quantity": "2"
+  },
+  {
+    "order_id": "LEG-1",
+    "customer_email": "alice@example.com",
+    "order_date": "2026-01-15",
+    "amount": "49.99",
+    "currency": "USD",
+    "status": "completed",
+    "country": "US",
+    "product_sku": "SKU-1001",
+    "quantity": "2"
+  }
+]
