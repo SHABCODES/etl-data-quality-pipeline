@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/processed/*.db
+data/processed/*.md
+.env
+*.egg-info/
+.DS_Store
+tests/test_orders.db
